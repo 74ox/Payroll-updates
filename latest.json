@@ -1,19 +1,19 @@
 {
-  "version": "1.6.0",
-  "notes": "Remove a payroll calculation. Includes Windows x64 NSIS + MSI installers and Tauri updater artifacts (latest.json + signatures).\r\n\r\n**Remove calculation**\r\n- Open a period that isn't posted yet under **Periods** and click **Remove calculation** to undo its payroll run.\r\n- Its payslips are deleted and every loan installment it deducted goes back to the loan balance, so you can upload the timesheet again from a clean start.\r\n- If the timesheet came from HR, it goes back to waiting for your approval. Salary changes made when it was approved are kept.\r\n- Posted periods can't be changed.\r\n\r\n**Fixes**\r\n- Opening a period that has no payroll run yet no longer shows a \"Payroll run not found\" error.",
-  "pub_date": "2026-11-29T10:22:35.363Z",
+  "version": "1.7.0",
+  "notes": "Salary changes report and refunds. Includes Windows x64 NSIS + MSI installers and Tauri updater artifacts (latest.json + signatures).\r\n\r\n**Salary changes report**\r\n- New **Reports → Salary changes**. Pick a from and to date to see every salary change that took effect in that time.\r\n- Each row shows the employee, the date, the monthly total before and after, the difference, the % change, and what changed in plain words. For example: \"Basic salary 750,000.000 → 800,000.000; Social security 25,000.000 → 30,000.000\".\r\n- New employees show their starting salary. The last rows total the change per currency. Export it to PDF or Excel to share.\r\n\r\n**Refunds (other addition)**\r\n- New **other addition**: a one-off amount paid on top of net pay, for example to give back 15,000 that was deducted in a month that is already posted.\r\n- Enter it with a note on the HR timesheet, or in the new optional column E (**other_addition**) of the Excel timesheet.\r\n- It is added after loans, so a loan can never take it, and it is paid even when net pay is otherwise 0.\r\n- On the payslip it shows on the line مستحقات أخرى and is included in total income. The payroll register shows it too.",
+  "pub_date": "2026-11-29T12:15:02.545Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV0c1aW1rNHRRTmRBbklqcTFIcUhMa2dTQjl5bzcrZzk5YkNxRU1XQmhiWmd2bHQ0N3dFRzZlVzA5amFnbS9xNTE0RkhkQVVJVkJpbEdreXZvMzhGUEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NzUxCWZpbGU6UGF5cm9sbCBBcHBfMS42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4wCk8vaTVaZE1UK2szeEtVY1A1T00zUFdoZWRaUm5CQTdLZEErelQxN0RzcG5LZDFmeHEvc1ZFVkNEaEpjOUlwUTBmbGNoaWNUQ1RrY1l4Mm9IT1VpMENRPT0K",
-      "url": "https://github.com/74ox/Payroll-updates/releases/download/v1.6.0/Payroll.App_1.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV0xYc25BZHFIWWpxQ0NYa0RCb2RoNnlicFlkK3owQjRMd1F5SnYrKzRXSlV4ZHdRYmRoZ3BWL0lpM3ZqU0hMb0JySVpudFpiRGUwRUFWalpkUTY5TXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU0NDk4CWZpbGU6UGF5cm9sbCBBcHBfMS43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNy4wClZjb2VVYjFkV2ZMWjErT0oxQlZENTJ1ZlZ3c0NjV2dQQnpRdE9jRmdQOE93TStoc0taYWZnZGkrZmpvMDJOdjhOcGw0d3hXWmlZK05xalpTelVsRERBPT0K",
+      "url": "https://github.com/74ox/Payroll-updates/releases/download/v1.7.0/Payroll.App_1.7.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV0c1aW1rNHRRTmRBbklqcTFIcUhMa2dTQjl5bzcrZzk5YkNxRU1XQmhiWmd2bHQ0N3dFRzZlVzA5amFnbS9xNTE0RkhkQVVJVkJpbEdreXZvMzhGUEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NzUxCWZpbGU6UGF5cm9sbCBBcHBfMS42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4wCk8vaTVaZE1UK2szeEtVY1A1T00zUFdoZWRaUm5CQTdLZEErelQxN0RzcG5LZDFmeHEvc1ZFVkNEaEpjOUlwUTBmbGNoaWNUQ1RrY1l4Mm9IT1VpMENRPT0K",
-      "url": "https://github.com/74ox/Payroll-updates/releases/download/v1.6.0/Payroll.App_1.6.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV0xYc25BZHFIWWpxQ0NYa0RCb2RoNnlicFlkK3owQjRMd1F5SnYrKzRXSlV4ZHdRYmRoZ3BWL0lpM3ZqU0hMb0JySVpudFpiRGUwRUFWalpkUTY5TXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU0NDk4CWZpbGU6UGF5cm9sbCBBcHBfMS43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNy4wClZjb2VVYjFkV2ZMWjErT0oxQlZENTJ1ZlZ3c0NjV2dQQnpRdE9jRmdQOE93TStoc0taYWZnZGkrZmpvMDJOdjhOcGw0d3hXWmlZK05xalpTelVsRERBPT0K",
+      "url": "https://github.com/74ox/Payroll-updates/releases/download/v1.7.0/Payroll.App_1.7.0_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV004R01USnFsUUNJUGlrSlVDR0lmcUU1TWkvQmhhZzdGbnFtTDBxK2lFWUxrMkYrL3Y3TUxxYTNITjFXemtkV0NvYjFhcEVQMkh3T21rRkRvVDlVV1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NzUxCWZpbGU6UGF5cm9sbCBBcHBfMS42LjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNi4wCmo1VHNrNFkwUWdaeU8xOGtoYlNRM1lIN2JTaXppd0xLUURiU0MwQkl5TXlzY1hsNWV5czNjbEZnSEpZVlFKemRpWXBaa3RVc0c2N3A0NkpGV2RPZ0RnPT0K",
-      "url": "https://github.com/74ox/Payroll-updates/releases/download/v1.6.0/Payroll.App_1.6.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV0U3Q1FDdHpCaEZYMnBneVR2YmFReW9xUTVaTjUyT3BOREhnOW54aTVhNVh3S0JKVzVCdnIwM2NzclZNb0IxcmRBSWw3WVYxOGpNeWpaeGptZHhRcFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU0NDk4CWZpbGU6UGF5cm9sbCBBcHBfMS43LjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNy4wCkRybW9OV2I5RzNRdTN5SnJOK3ZtejArTzBlNHAxb1VUYlhLUkx4TjlReUlIWjhuUkRjcjRGQ3VDcEVTSGhQNVNDUGZsdTVBaWVLSjY4TlNiaEFHVER3PT0K",
+      "url": "https://github.com/74ox/Payroll-updates/releases/download/v1.7.0/Payroll.App_1.7.0_x64_en-US.msi"
     }
   }
 }

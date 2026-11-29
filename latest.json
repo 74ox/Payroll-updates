@@ -1,18 +1,18 @@
 {
   "version": "1.6.0",
   "notes": "Remove a payroll calculation. Includes Windows x64 NSIS + MSI installers and Tauri updater artifacts (latest.json + signatures).\r\n\r\n**Remove calculation**\r\n- Open a period that isn't posted yet under **Periods** and click **Remove calculation** to undo its payroll run.\r\n- Its payslips are deleted and every loan installment it deducted goes back to the loan balance, so you can upload the timesheet again from a clean start.\r\n- If the timesheet came from HR, it goes back to waiting for your approval. Salary changes made when it was approved are kept.\r\n- Posted periods can't be changed.\r\n\r\n**Fixes**\r\n- Opening a period that has no payroll run yet no longer shows a \"Payroll run not found\" error.",
-  "pub_date": "2026-11-29T10:19:15.308Z",
+  "pub_date": "2026-11-29T10:22:35.363Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV05SV3N4UE5WZnVvN1AzZzdjYk80V2VRdEdoZnFSdmFLR0VHY0FoV3Qramc1a0ZnUi83M2hCS2x0S3FZWTh3dUV1TXRiZWgrdTJDUU8xKzRJTlY1bFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NTQzCWZpbGU6UGF5cm9sbCBBcHBfMS42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4wCk5iU1VIeGhLU2VscHR3MFB2N2ZhMlFhTzlnem5DNHRTengyZm9JSXhRYVVqZHFBMmtWY242dUdielNQU0wxYjhtS2RsV0ZTeXhYczdHTWs5SldHM0RBPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV0c1aW1rNHRRTmRBbklqcTFIcUhMa2dTQjl5bzcrZzk5YkNxRU1XQmhiWmd2bHQ0N3dFRzZlVzA5amFnbS9xNTE0RkhkQVVJVkJpbEdreXZvMzhGUEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NzUxCWZpbGU6UGF5cm9sbCBBcHBfMS42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4wCk8vaTVaZE1UK2szeEtVY1A1T00zUFdoZWRaUm5CQTdLZEErelQxN0RzcG5LZDFmeHEvc1ZFVkNEaEpjOUlwUTBmbGNoaWNUQ1RrY1l4Mm9IT1VpMENRPT0K",
       "url": "https://github.com/74ox/Payroll-updates/releases/download/v1.6.0/Payroll.App_1.6.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV05SV3N4UE5WZnVvN1AzZzdjYk80V2VRdEdoZnFSdmFLR0VHY0FoV3Qramc1a0ZnUi83M2hCS2x0S3FZWTh3dUV1TXRiZWgrdTJDUU8xKzRJTlY1bFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NTQzCWZpbGU6UGF5cm9sbCBBcHBfMS42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4wCk5iU1VIeGhLU2VscHR3MFB2N2ZhMlFhTzlnem5DNHRTengyZm9JSXhRYVVqZHFBMmtWY242dUdielNQU0wxYjhtS2RsV0ZTeXhYczdHTWs5SldHM0RBPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV0c1aW1rNHRRTmRBbklqcTFIcUhMa2dTQjl5bzcrZzk5YkNxRU1XQmhiWmd2bHQ0N3dFRzZlVzA5amFnbS9xNTE0RkhkQVVJVkJpbEdreXZvMzhGUEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NzUxCWZpbGU6UGF5cm9sbCBBcHBfMS42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4wCk8vaTVaZE1UK2szeEtVY1A1T00zUFdoZWRaUm5CQTdLZEErelQxN0RzcG5LZDFmeHEvc1ZFVkNEaEpjOUlwUTBmbGNoaWNUQ1RrY1l4Mm9IT1VpMENRPT0K",
       "url": "https://github.com/74ox/Payroll-updates/releases/download/v1.6.0/Payroll.App_1.6.0_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV0c1a1hDK0JRNVpvdXdSakhqbVdXc3lXTzhxTnl5N0txa1VxNkZPM003MjRHRllvajlUNmJ6MWxubHlrbkN2V0hVR0xlWEJZKzlnMytMQUFHaVZheVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NTQzCWZpbGU6UGF5cm9sbCBBcHBfMS42LjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNi4wCnU3dDg1RkpkMmNCNDVjR3pSRzA0NDI5V3QxaC9hNHExeGV6ek5NQzhZVEh1RUhRZ1BLcUpkRG94R3Q5UEROYjNqQldEVDFmbjRCdEkxN3ZYSktKZUFBPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTDhXbWwyWFJQV004R01USnFsUUNJUGlrSlVDR0lmcUU1TWkvQmhhZzdGbnFtTDBxK2lFWUxrMkYrL3Y3TUxxYTNITjFXemtkV0NvYjFhcEVQMkh3T21rRkRvVDlVV1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3NzUxCWZpbGU6UGF5cm9sbCBBcHBfMS42LjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuNi4wCmo1VHNrNFkwUWdaeU8xOGtoYlNRM1lIN2JTaXppd0xLUURiU0MwQkl5TXlzY1hsNWV5czNjbEZnSEpZVlFKemRpWXBaa3RVc0c2N3A0NkpGV2RPZ0RnPT0K",
       "url": "https://github.com/74ox/Payroll-updates/releases/download/v1.6.0/Payroll.App_1.6.0_x64_en-US.msi"
     }
   }
